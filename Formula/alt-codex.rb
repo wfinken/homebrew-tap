@@ -5,21 +5,21 @@
 class AltCodex < Formula
   desc "Switch Codex accounts at the speed of thought."
   homepage "https://github.com/wfinken/alt-codex"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/wfinken/alt-codex/releases/download/v0.1.0/alt-codex_0.1.0_darwin_amd64.tar.gz"
-      sha256 "6aa0c4d5d6d136460fe85f32dc20a47a29c055aa999cbcc040ce85ea5974d0be"
+      url "https://github.com/wfinken/alt-codex/releases/download/v0.1.1/alt-codex_0.1.1_darwin_amd64.tar.gz"
+      sha256 "e1219c1e32ad74da568d2ecc988ec56186f970fe68b885ba226b116c467c0bb1"
 
       define_method(:install) do
         bin.install "alt-codex"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/wfinken/alt-codex/releases/download/v0.1.0/alt-codex_0.1.0_darwin_arm64.tar.gz"
-      sha256 "a45b11b86d6a706ae5388526db9527936b6bd4bac44ea13f4c0436ac43899341"
+      url "https://github.com/wfinken/alt-codex/releases/download/v0.1.1/alt-codex_0.1.1_darwin_arm64.tar.gz"
+      sha256 "b1c99ec2b58814bd08a3c07c85f8a2a10dcf0afe160da81c4341bbaff212917f"
 
       define_method(:install) do
         bin.install "alt-codex"
@@ -29,15 +29,15 @@ class AltCodex < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/wfinken/alt-codex/releases/download/v0.1.0/alt-codex_0.1.0_linux_amd64.tar.gz"
-      sha256 "2892580c7604beefa97d1af20f33f44bd9fec2f9658a100cd360dfcc4c5f4557"
+      url "https://github.com/wfinken/alt-codex/releases/download/v0.1.1/alt-codex_0.1.1_linux_amd64.tar.gz"
+      sha256 "45e3db1d0555d8f6f54f292f29250355e3cdc1e367d1906a8385de44926fb49d"
       define_method(:install) do
         bin.install "alt-codex"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/wfinken/alt-codex/releases/download/v0.1.0/alt-codex_0.1.0_linux_arm64.tar.gz"
-      sha256 "52f21ca9be236390888e78de843a66661488a080acf58f50e1eb10ed0e9fb695"
+      url "https://github.com/wfinken/alt-codex/releases/download/v0.1.1/alt-codex_0.1.1_linux_arm64.tar.gz"
+      sha256 "bcb37ae309c287fb6c287c19c7345ea1353bd3c62c0345110935f5fa3e6824a1"
       define_method(:install) do
         bin.install "alt-codex"
       end
