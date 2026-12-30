@@ -14,3 +14,4 @@ brew install <formula>
 | Formula | Description |
 | --- | --- |
 | [alt-codex](https://github.com/wfinken/alt-codex) | Switch Codex accounts at the speed of thought. |
+| [mailtoolkit](https://github.com/wfinken/mailtoolkit) | Email diagnostics for DNS, SPF, DKIM, DMARC, SMTP and TLS. |
