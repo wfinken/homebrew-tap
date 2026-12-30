@@ -5,27 +5,28 @@
 class Mailtoolkit < Formula
   desc "Email diagnostics for DNS, SPF, DKIM, DMARC, SMTP and TLS"
   homepage "https://github.com/wfinken/mailtoolkit"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/wfinken/mailtoolkit/releases/download/v0.1.0/mailtoolkit-0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "1d5205873ef635cf96841c097d25c6c61eaf1bf42d5320af845e6268e9fcf4d0"
+      url "https://github.com/wfinken/mailtoolkit/releases/download/v0.2.0/mailbench-0.2.0-macos-arm64.tar.gz"
+      sha256 "a1f7c3dc5d551d2603ea81f2ceb374dd0c442a55ce6694d225cc978fa0e5e58c"
     end
     on_intel do
-      url "https://github.com/wfinken/mailtoolkit/releases/download/v0.1.0/mailtoolkit-0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "826e6115ac0ebc835473f0eb4afff274e28acf317fdcca1fe53ebb6cd561c527"
+      url "https://github.com/wfinken/mailtoolkit/releases/download/v0.2.0/mailbench-0.2.0-macos-x64.tar.gz"
+      sha256 "e23107561f31fcfc57bea95a1a4151f406ff195895e3c9f5cb78ba00f00b5dba"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/wfinken/mailtoolkit/releases/download/v0.1.0/mailtoolkit-0.1.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "3d01ef5598556ebc2ab0bc418f78a301fae0116f0a5817f2befda6b588ea22c5"
+      url "https://github.com/wfinken/mailtoolkit/releases/download/v0.2.0/mailbench-0.2.0-linux-arm64.tar.gz"
+      sha256 "d7a947c9bd5cca72dc6ca9173e62339a4988ddcdf782877f73052d4424cdff8f"
     end
     on_intel do
-      url "https://github.com/wfinken/mailtoolkit/releases/download/v0.1.0/mailtoolkit-0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "7d1bb28a21bb97fc1d47a79b4e052a9736203dbbc895d9612284f92425027b1a"
+      url "https://github.com/wfinken/mailtoolkit/releases/download/v0.2.0/mailbench-0.2.0-linux-x64.tar.gz"
+      sha256 "8ffec87837ac8959cf48412595292f6248a89fc9d96d687bdbc0f0b9f9d8230e"
     end
   end
 
